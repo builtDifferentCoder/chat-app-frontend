@@ -1,0 +1,251 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+:root {
+   /* ==================================================
+     BRAND / SEMANTIC COLORS
+  ================================================== */
+   --color-primary: #0088ff;
+   --color-primary-hover: #007ae6;
+   --color-primary-active: #006dcc;
+
+   --color-background: #ffffff;
+   --color-surface: #111111;
+   --color-surface-alt: #1a1c21;
+
+   --color-text-primary: #000000;
+   --color-text-secondary: #bfc7d5;
+   --color-text-muted: #7e8799;
+
+   --color-border: #1e1e1e;
+   --color-white: #ffffff;
+
+   --color-success: #22c55e;
+   --color-danger: #e51b1b;
+   --color-warning: #e7aa0b;
+
+   /* ==================================================
+     FONT FAMILY
+  ================================================== */
+   --font-primary: "Inter", sans-serif;
+
+   /* ==================================================
+     FONT WEIGHTS
+  ================================================== */
+   --font-regular: 400;
+   --font-medium: 500;
+   --font-semibold: 600;
+   --font-bold: 700;
+
+   /* ==================================================
+     TYPOGRAPHY SCALE
+  ================================================== */
+
+   /* Display */
+   --text-display-xl: 32px;
+   --text-display-lg: 28px;
+   --text-display-md: 24px;
+   --text-display-sm: 20px;
+
+   /* Body */
+   --text-xl: 18px;
+   --text-lg: 16px;
+   --text-md: 14px;
+   --text-sm: 12px;
+   --text-xs: 10px;
+
+   /* ==================================================
+     LINE HEIGHTS
+  ================================================== */
+   --leading-display-xl: 40px;
+   --leading-display-lg: 36px;
+   --leading-display-md: 32px;
+   --leading-display-sm: 28px;
+
+   --leading-xl: 28px;
+   --leading-lg: 24px;
+   --leading-md: 22px;
+   --leading-sm: 18px;
+   --leading-xs: 16px;
+
+   /* ==================================================
+     SPACING
+  ================================================== */
+   --space-1: 4px;
+   --space-2: 8px;
+   --space-3: 12px;
+   --space-4: 16px;
+   --space-5: 20px;
+   --space-6: 24px;
+   --space-8: 32px;
+   --space-10: 40px;
+   --space-12: 48px;
+   --space-16: 64px;
+   --space-20: 80px;
+
+   /* ==================================================
+     BORDER RADIUS
+  ================================================== */
+   --radius-sm: 8px;
+   --radius-md: 12px;
+   --radius-lg: 16px;
+   --radius-xl: 24px;
+   --radius-full: 9999px;
+
+   /* ==================================================
+     SHADOWS
+  ================================================== */
+   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+   --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.12);
+   --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.18);
+
+   /* ==================================================
+     TRANSITIONS
+  ================================================== */
+   --transition-fast: 0.2s ease;
+   --transition-normal: 0.3s ease;
+
+   /* ==================================================
+     FULL COLOR PALETTE
+  ================================================== */
+
+   /* Pink */
+   --pink-50: #fcedf8;
+   --pink-100: #f7c8ea;
+   --pink-200: #f3aedf;
+   --pink-300: #ed89d1;
+   --pink-400: #e972c8;
+   --pink-500: #e44fba;
+   --pink-600: #cf48a9;
+   --pink-700: #a23884;
+   --pink-800: #7d2b66;
+   --pink-900: #60214e;
+
+   /* Blue */
+   --blue-50: #e6f3ff;
+   --blue-100: #d9edff;
+   --blue-200: #b0daff;
+   --blue-500: #0088ff;
+   --blue-600: #007ae6;
+   --blue-700: #006dcc;
+   --blue-800: #0066bf;
+   --blue-900: #003059;
+
+   /* Grey */
+   --grey-50: #f1f2f4;
+   --grey-100: #d3d6dd;
+   --grey-200: #bec2cc;
+   --grey-300: #a1a6b5;
+   --grey-400: #8e95a6;
+   --grey-500: #727a90;
+   --grey-600: #686f83;
+   --grey-700: #515766;
+   --grey-800: #3f434f;
+   --grey-900: #30333c;
+
+   /* Black */
+   --black-50: #e9eaea;
+   --black-100: #bbbcbe;
+   --black-200: #9a9c9f;
+   --black-300: #6c6f73;
+   --black-400: #505358;
+   --black-500: #24282e;
+   --black-600: #21242a;
+   --black-700: #1a1c21;
+   --black-800: #141619;
+   --black-900: #0f1113;
+
+   /* Red */
+   --red-50: #fce8e8;
+   --red-100: #f7b8b8;
+   --red-200: #f39696;
+   --red-300: #ee6666;
+   --red-400: #ea4949;
+   --red-500: #e51b1b;
+   --red-600: #d01919;
+   --red-700: #a31313;
+   --red-800: #7e0f0f;
+   --red-900: #600b0b;
+
+   /* Orange */
+   --orange-50: #feefec;
+   --orange-100: #facdc3;
+   --orange-200: #f8b4a6;
+   --orange-300: #f5927d;
+   --orange-400: #f37d64;
+   --orange-500: #f05d3d;
+   --orange-600: #da5538;
+   --orange-700: #aa422b;
+   --orange-800: #843322;
+   --orange-900: #65271a;
+
+   /* Yellow */
+   --yellow-50: #fdf7e7;
+   --yellow-100: #f8e5b3;
+   --yellow-200: #f4d88f;
+   --yellow-300: #efc65c;
+   --yellow-400: #ecbb3c;
+   --yellow-500: #e7aa0b;
+   --yellow-600: #d29b0a;
+   --yellow-700: #a47908;
+   --yellow-800: #7f5e06;
+   --yellow-900: #614705;
+}
+
+/* ==================================================
+   BASE STYLES
+================================================== */
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+html,
+body {
+   min-height: 100%;
+   scroll-behavior: smooth;
+}
+
+body {
+   background: var(--color-background);
+   color: var(--color-text-primary);
+   font-family: var(--font-primary);
+   font-size: var(--text-md);
+   line-height: var(--leading-md);
+   text-rendering: optimizeLegibility;
+   -webkit-font-smoothing: antialiased;
+}
+
+/* ==================================================
+   GLOBAL ELEMENTS
+================================================== */
+
+button {
+   cursor: pointer;
+   transition: var(--transition-fast);
+}
+
+input,
+textarea,
+select,
+button {
+   font: inherit;
+}
+
+a {
+   color: inherit;
+   text-decoration: none;
+}
+
+img {
+   display: block;
+   max-width: 100%;
+}
+
+::selection {
+   background: var(--color-primary);
+   color: var(--color-white);
+}
